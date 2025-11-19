@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  background: #eef1f5;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1d3557;
+}
+
+.header-status {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #dcdfe4;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #1d3557;
+}
+
+/* FORM */
+.mission-form textarea {
+  width: 100%;
+  height: 90px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  resize: none;
+}
+
+.mission-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  background: #457b9d;
+  color: white;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.mission-form button:hover {
+  background: #1d3557;
+}
+
+.mission-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+/* Mission Cards */
+.mission-card {
+  background: #ffffff;
+  padding: 15px;
+  margin-bottom: 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.mission-card:hover {
+  border-color: #457b9d;
+}
+
+.mission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mission-name {
+  font-weight: bold;
+  color: #1d3557;
+}
+
+.mission-id {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.status-badge.queued {
+  background: #ffbf00;
+}
+
+.status-badge.in_progress {
+  background: #3399ff;
+}
+
+.status-badge.completed {
+  background: #28a745;
+}
+
+.status-badge.failed {
+  background: #dc3545;
+}
+
+/* Status Indicator */
+.status-indicator {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+}
+
+.status-indicator.online {
+  background: #28a745;
+}
+
+.status-indicator.offline {
+  background: #dc3545;
+}
+
+.status-indicator.checking {
+  background: #ffbf00;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
